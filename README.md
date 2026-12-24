@@ -12,7 +12,7 @@
 | 平台 | 稳定版（stable） | 开发版（dev）                                                                                                     |
 | --- | --- |--------------------------------------------------------------------------------------------------------------|
 | Android | [easemob-sdk-4.27.0.zip](https://github.com/easemob/chat-sdk/raw/dev/android/stable/easemob-sdk-4.27.0.zip) | [easemob-sdk-5.2.1.zip](https://github.com/easemob/chat-sdk/raw/dev/android/dev/easemob-sdk-5.2.1.zip) |
-| iOS | [iOS_IM_SDK_V4.27.0.zip](https://github.com/easemob/chat-sdk/raw/dev/iOS/stable/iOS_IM_SDK_V4.27.0.zip) | [iOS_IM_SDK_V5.2.0.zip](https://github.com/easemob/chat-sdk/raw/dev/iOS/dev/iOS_IM_SDK_V5.2.0.zip)     |
+| iOS | [iOS_IM_SDK_V4.27.1.zip](https://github.com/easemob/chat-sdk/raw/dev/iOS/stable/iOS_IM_SDK_V4.27.1.zip) | [iOS_IM_SDK_V5.2.0.zip](https://github.com/easemob/chat-sdk/raw/dev/iOS/dev/iOS_IM_SDK_V5.2.0.zip)     |
 | Web | [websdk-4.27.0.zip](https://github.com/easemob/chat-sdk/raw/dev/web/stable/websdk-4.27.0.zip) | [websdk-5.2.0.zip](https://github.com/easemob/chat-sdk/raw/dev/web/dev/websdk-5.2.0.zip)               |
 | 小程序（miniProgram） | [miniProgram-4.27.0.zip](https://github.com/easemob/chat-sdk/raw/dev/miniProgram/stable/miniProgram-4.27.0.zip) | [websdk-5.2.0.zip](https://github.com/easemob/chat-sdk/raw/dev/miniProgram/dev/websdk-5.2.0.zip)       |
 | HarmonyOS | [chatsdk-1.17.0.har](https://github.com/easemob/chat-sdk/raw/dev/HarmonyOS/stable/chatsdk-1.17.0.har) | [chatsdk-5.1.0.har](https://github.com/easemob/chat-sdk/raw/dev/HarmonyOS/dev/chatsdk-5.1.0.har) |
